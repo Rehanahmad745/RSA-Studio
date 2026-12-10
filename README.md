@@ -1,0 +1,2 @@
+# RSA Studio
+This project builds RSA from scratch in C++17 using only 64-bit integers, with no big-number or cryptography libraries. It includes fast modular exponentiation, the Euclidean and extended Euclidean algorithms, modular inverses, key generation, and encryption and decryption of numbers and text. It then uses these functions to break a small key by factoring it. A web interface runs on the same C++ code and animates each step of RSA.
