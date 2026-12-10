@@ -18,9 +18,9 @@ Only `+ - * / %` are used on integers. There is no `__int128`, `pow`, GMP, Boost
 | File | Purpose |
 |---|---|
 | `rsa.h`, `rsa.cpp` | All functions B0 to B8 |
-| `test_rsa.cpp` | Runs every assert from the project sheet (B9) |
+| `test-rsa.cpp` | Runs every assert from the project sheet (B9) |
 | `demo.cpp` | Interactive demo: keys, encrypt, decrypt (B9) |
-| `break_key.cpp` | Breaks the instructor's toy key (B10) |
+| `break-key.cpp` | Breaks the instructor's toy key (B10) |
 | `rsa_cli.cpp` | Small command-line wrapper around `rsa.cpp` used by the UI |
 | `server.py` | Tiny Python server that connects the web page to `rsa_cli` |
 | `rsa_studio.html` | The web interface |
@@ -28,7 +28,7 @@ Only `+ - * / %` are used on integers. There is no `__int128`, `pow`, GMP, Boost
 ## How to build and run (Part B)
 
 ```
-g++ -std=c++17 -O2 rsa.cpp test_rsa.cpp -o test_rsa
+g++ -std=c++17 -O2 rsa.cpp test-rsa.cpp -o test_rsa
 ./test_rsa
 ```
 Expected output: `All tests passed`
@@ -51,7 +51,7 @@ Decrypted: STOP
 ```
 
 ```
-g++ -std=c++17 -O2 rsa.cpp break_key.cpp -o break_key
+g++ -std=c++17 -O2 rsa.cpp break-key.cpp -o break_key
 ./break_key
 ```
 
